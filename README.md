@@ -1,16 +1,22 @@
-## Hi there 👋
+Hello there, i'm Kishore👾 — building practical tools, ai systems, and data pipelines.
 
-<!--
-**sparky047/sparky047** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Things i enjoy building ✨
+* local-first utilities that skip unnecessary cloud bloat
+* machine learning & streaming analytics models
+* automated document intelligence workflows
 
-Here are some ideas to get you started:
+### Some cool projects ✨
+* [Winclip](https://github.com) - local wi-fi clipboard sync linking iphone shortcuts with windows. 🛠️
+* [tradedoc-ai](https://github.com) - automated classification and ocr verification for trade finance records. ⚡
+* [financial-decision-intelligence-assistant](https://github.com) - hybrid rag and text-to-sql engine for evaluating corporate finances. ⚡
+* [real-time-credit-card-fraud-detection](https://github.com) - live transaction anomaly scoring built with kafka and xgboost. ⚡
+* [loan_prediction](https://github.com) - scikit-learn pipeline comparing ensemble models for credit eligibility. ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+* python, sql, scikit-learn, xgboost, pytorch, kafka, rag
+
+---
+
+> *"what i cannot create, i do not understand."* — richard feynman 🧠
+
+
